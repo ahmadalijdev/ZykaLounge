@@ -221,7 +221,7 @@ a {
   position: relative;
   z-index: 2;
   width: min(90%, 1500px);
-  margin: 90px auto 0;
+  margin: 90px 5vw 0;
 }
 
 .hero-label {
