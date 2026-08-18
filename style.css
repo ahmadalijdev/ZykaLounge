@@ -1772,6 +1772,9 @@ a {
     .contact-form {
         padding: 30px;
     }
+    .hero-image{
+    visibility: hidden;
+  }
 } 
 .contact-form .about-button {
     display: inline-flex;
